@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+motor
+pymongo
+scikit-learn
+pandas
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+jupyter
+ipykernel
+fpdf
